@@ -2,7 +2,7 @@ Welcome to the casanntra wiki!
 
 
 
-Interoperability standards:
+# Interoperability standards:
 
 1. Simulation output or data that feeds training will be provided in csv files.
 *  One file per case (so that adding a case is just plopping a file and perhaps updating a list)
