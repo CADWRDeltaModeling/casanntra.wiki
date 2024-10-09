@@ -7,7 +7,10 @@ Welcome to the casanntra wiki!
 1. Simulation output or data that feeds training will be provided in csv files.
 *  One file per case (so that adding a case is just plopping a file and perhaps updating a list)
 *  sep = comma  date format is 2018-12-28 and if needed ISO time format 2018-12-28T14:30. Note that all I care about really is 1) no 24:00 like DSS, no spaces, lexicographical order = chronological.
-*   float_format="%.2f" for all variables or something similar to both save space  and make read/write code simple
+* float_format="%.2f" for all variables or something similar to both save space  and make read/write code simple
+* Add "model" (e.g. DSM2, SCHISM,RMA), scene ("base", "suisun","cache","slr3ft"), and case (are we just using integer codes?) as columnts. 
+* file names should end in those characteristics, underscore separated *otherstuffyouneed_schism_suisun_1.csv*
+
 
 2. Use units that make sense to CalSIM. That would mostly be feet, feet^2 (for energy), ft^3/s for flow including NDOI, km for X2. 
 
@@ -36,3 +39,4 @@ Welcome to the casanntra wiki!
 9. We agree about tidal energy and tidal range computations, but I'd like to see us put it in the code just to make it well documented as well as our choice of station. 
 
 10. We probably have more to sort through making our consumptive use and ndoi tally with CalSIM.
+
