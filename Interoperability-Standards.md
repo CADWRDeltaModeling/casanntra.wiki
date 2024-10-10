@@ -1,7 +1,4 @@
 
-
-# Interoperability standards:
-
 1. Simulation output or data that feeds training will be provided in csv files.
 *  One file per case (so that adding a case is just plopping a file and perhaps updating a list)
 *  sep = comma  date format is 2018-12-28 and if needed ISO time format 2018-12-28T14:30. Note that all I care about really is 1) no 24:00 like DSS, no spaces, lexicographical order = chronological.
