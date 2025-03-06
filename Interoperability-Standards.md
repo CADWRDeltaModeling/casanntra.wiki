@@ -19,7 +19,7 @@
 
 7. It would be nice to agree on common names for the inputs. As part of calsurrogate I will be expecting inputs with conceptual names like "sac".  I prefer pythonic labels (lower case underscore, but mostly only one word). We can have a table somewhere to describe the metadata. Some simple ones used in the past are:
 
-    * A comment on the data format and metadata is [here](data/readme.md)
+    * A comment on the data format and metadata is [here](../data/readme.md)
 
 8. Probably less agreement on output ... but it would be a superset of what might be used for training: emm_ec, jer_ec, etc.
 
